@@ -24,7 +24,7 @@ Remittances support millions of Filipino households. Understanding **who sends, 
 
 ## About the Data
 
-- **4,215 people** answered the survey. Using the PSA's weighting, they stand in for about **3.03 million** overseas Filipinos.
+- **4,215 people** answered the survey. Using the PSA's weighting, they stand in for about **3.03 million** overseas Filipinos and **2.05 million** estimated workers.
 - Some of them have already returned home.
 - Not everyone worked abroad (about 23% did not), so questions about income and remittances are blank for them. That is expected and not a mistake.
 
