@@ -153,7 +153,7 @@ The choice depends strongly on **education and where you work**.
 
 ## Finding 2: How Much of Their Pay Do They Send Home?
 
-The survey does not say whether the remittance amount covers one month or longer. Using one month gives impossible results (most people would be sending more than they earn), so we assumed **six months**. **This is an assumption and should be confirmed with PSA.**
+The survey does not say whether the remittance amount covers one month or longer. Using one month gives impossible results (most people would be sending more than they earn), hence assuming **six months**. **This is an assumption and should be confirmed with PSA.**
 
 **Result:** The typical worker sends about **39% of their income** home.
 
@@ -174,7 +174,7 @@ The survey does not say whether the remittance amount covers one month or longer
 
 ## Finding 3: Four Types of Senders
 
-We grouped remitters by how they behave (how much they earn, send, save and invest, and how long they have been abroad). The groups are **descriptive labels, not hard categories**: they overlap somewhat.
+Grouped remitters by how they behave (how much they earn, send, save and invest, and how long they have been abroad). The groups are **descriptive labels, not hard categories**: they overlap somewhat.
 
 | Type | Share of senders | Typical pay | Typical amount sent | Months abroad | Age | Spent / saved / invested | Who they are |
 |---|---|---|---|---|---|---|---|
